@@ -6,7 +6,7 @@
 
   <!-- 首页 -->
   <url>
-    <loc>https://你的域名.com/</loc>
+    <loc>https://lottery-analyzer-seven.vercel.app/</loc>
     <lastmod>2024-02-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
@@ -14,7 +14,7 @@
 
   <!-- 数据导入页面 -->
   <url>
-    <loc>https://你的域名.com/#/import</loc>
+    <loc>https://lottery-analyzer-seven.vercel.app/#/import</loc>
     <lastmod>2024-02-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -22,7 +22,7 @@
 
   <!-- 统计分析页面 -->
   <url>
-    <loc>https://你的域名.com/#/statistics</loc>
+    <loc>https://lottery-analyzer-seven.vercel.app/#/statistics</loc>
     <lastmod>2024-02-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
@@ -30,7 +30,7 @@
 
   <!-- 高级分析页面 -->
   <url>
-    <loc>https://你的域名.com/#/advanced</loc>
+    <loc>https://lottery-analyzer-seven.vercel.app/#/advanced</loc>
     <lastmod>2024-02-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
@@ -38,7 +38,7 @@
 
   <!-- 智能生成页面 -->
   <url>
-    <loc>https://你的域名.com/#/generator</loc>
+    <loc>https://lottery-analyzer-seven.vercel.app/#/generator</loc>
     <lastmod>2024-02-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
@@ -46,7 +46,7 @@
 
   <!-- 生成历史页面 -->
   <url>
-    <loc>https://你的域名.com/#/history</loc>
+    <loc>https://lottery-analyzer-seven.vercel.app/#/history</loc>
     <lastmod>2024-02-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>

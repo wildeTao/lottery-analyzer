@@ -20,7 +20,7 @@ User-agent: 360Spider
 Allow: /
 
 # Sitemap位置
-Sitemap: https://你的域名.com/sitemap.xml
+Sitemap: https://lottery-analyzer-seven.vercel.app/sitemap.xml
 
 # 爬取延迟（可选）
 Crawl-delay: 1
